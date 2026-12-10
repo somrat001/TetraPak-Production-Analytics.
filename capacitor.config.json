@@ -1,0 +1,9 @@
+{
+  "appId": "com.thenar.tetrapakproductionanalytics",
+  "appName": "TetraPak Production Analytics",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
